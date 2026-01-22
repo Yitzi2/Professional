@@ -28,8 +28,21 @@
     <p>As such, I decided to change my career path and go into software engineering instead.  The job search proved difficult, and for a time I considered becoming an actuary instead.  I in fact took three actuarial exams, passing Probability with a score of 10 and Financial Mathematics with a score of 9, but I did poorly on Financial Economics on my first attempt, and did not retry it before switching back to software engineering.</p>
     <p>I signed up for a coding bootcamp by Thinkful (now Chegg Skills), more for the assistance finding an entry-level job than for the software training, as I had already been programming for a few years (though I did learn a few tools such as Git from the program).  Before I graduated, though, I got a job at nTopology (now nTop); as a CAD company, they found my mathematics background appealing.</p>
     <p>For several years, I worked for nTop on the geometry side, building the systems to implement, in their implicit representation, standard CAD concepts such as lofts and sweeps.  I also did significant work on their contouring algorithm (which, at the time, used an open-source library called libfive), trying to find a contouring algorithm that would capture "sharp" features such as edges and points (a challenge for the simple Marching Cubes algorithm) while avoiding self-intersecting triangles (which are often a problem for dual contouring, the algorithm that libfive had been using instead).</p>
-    TBC
+    <p>Early in 2019, I began also working, under Ignacio Fraga, on the "platform", consisting of:</p>
+    <ol>
+        <li>
+            The underlying representation of the CAD tree used in the program.
+        </li>
+        <li>
+            The system for "building" the CAD tree to generate objects that could be seen in the viewport, operated on by further blocks in the tree, etc.
+        </li>
+        <li>
+            Conceptually underlying all of it, what is effectively a custom programming language (declarative, functional, statically typed).
+        </li>
+             The front-end UI (originally powered by Juce, later migrating to Qt) was also part of the "platform" work, though I was not very involved in this part of it.
+        </li>
+    <ol>
+    <p>I found myself to be a natural at the "platform" work, and for about a year, I worked on both geometry and platform, but over time I migrated more toward the "platform" side and eventually stopped working on the geometry side.</p>
+    <p>I continued to work on and maintain the "platform" side for several years, much of it remote (first due to COVID, then later due to moving to the Boston area when I got married), but my job was one of a number cut in October 2025 in a reorganization by the new CTO.</p>
 </body>
 </html>
-
-Last geometry work was in early 2020, first platform work was ?
