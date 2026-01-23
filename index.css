@@ -1,0 +1,11 @@
+body {
+  background-color: rgb(214, 225, 254);
+  border-width: 1px 2px 2px;
+  border-style: solid;
+  border-color: rgb(72, 141, 70);
+  padding: 30px;
+  margin: 0px;
+}
+h1 {
+  text-align: center;
+}
